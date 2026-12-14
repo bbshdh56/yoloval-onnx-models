@@ -1,0 +1,191 @@
+Game or variant,Export,Input size,Class count,Input tensor,Output tensor,Class names in ID order (0 first),Package filename
+Apex Legends,v8,192,3,"images, shape [1,3,192,192], FLOAT","output0, shape [1,7,756], FLOAT",Enemy body | Teammate body | Downed player,apexv81920ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v8,256,3,"images, shape [1,3,256,256], FLOAT","output0, shape [1,7,1344], FLOAT",Enemy body | Teammate body | Downed player,apexv82560ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v8,320,3,"images, shape [1,3,320,320], FLOAT","output0, shape [1,7,2100], FLOAT",Enemy body | Teammate body | Downed player,apexv83200ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v8,416,3,"images, shape [1,3,416,416], FLOAT","output0, shape [1,7,3549], FLOAT",Enemy body | Teammate body | Downed player,apexv84160ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v8,640,3,"images, shape [1,3,640,640], FLOAT","output0, shape [1,7,8400], FLOAT",Enemy body | Teammate body | Downed player,apexv86400ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v11,192,3,"images, shape [1,3,192,192], FLOAT","output0, shape [1,7,756], FLOAT",Enemy body | Teammate body | Downed player,apexv111920ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v11,256,3,"images, shape [1,3,256,256], FLOAT","output0, shape [1,7,1344], FLOAT",Enemy body | Teammate body | Downed player,apexv112560ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v11,320,3,"images, shape [1,3,320,320], FLOAT","output0, shape [1,7,2100], FLOAT",Enemy body | Teammate body | Downed player,apexv113200ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v11,416,3,"images, shape [1,3,416,416], FLOAT","output0, shape [1,7,3549], FLOAT",Enemy body | Teammate body | Downed player,apexv114160ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v11,640,3,"images, shape [1,3,640,640], FLOAT","output0, shape [1,7,8400], FLOAT",Enemy body | Teammate body | Downed player,apexv116400ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v26,192,3,"images, shape [1,3,192,192], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Teammate body | Downed player,apexv261920ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v26,256,3,"images, shape [1,3,256,256], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Teammate body | Downed player,apexv262560ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v26,320,3,"images, shape [1,3,320,320], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Teammate body | Downed player,apexv263200ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v26,416,3,"images, shape [1,3,416,416], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Teammate body | Downed player,apexv264160ebody1tbody2daodi_1203_ONNX.zip
+Apex Legends,v26,640,3,"images, shape [1,3,640,640], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Teammate body | Downed player,apexv266400ebody1tbody2daodi_1203_ONNX.zip
+Arena Breakout,v8,192,5,"images, shape [1,3,192,192], FLOAT","output0, shape [1,9,756], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv81920ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v8,256,5,"images, shape [1,3,256,256], FLOAT","output0, shape [1,9,1344], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv82560ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v8,320,5,"images, shape [1,3,320,320], FLOAT","output0, shape [1,9,2100], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv83200ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v8,416,5,"images, shape [1,3,416,416], FLOAT","output0, shape [1,9,3549], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv84160ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v8,640,5,"images, shape [1,3,640,640], FLOAT","output0, shape [1,9,8400], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv86400ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v11,192,5,"images, shape [1,3,192,192], FLOAT","output0, shape [1,9,756], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv111920ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v11,256,5,"images, shape [1,3,256,256], FLOAT","output0, shape [1,9,1344], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv112560ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v11,320,5,"images, shape [1,3,320,320], FLOAT","output0, shape [1,9,2100], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv113200ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v11,416,5,"images, shape [1,3,416,416], FLOAT","output0, shape [1,9,3549], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv114160ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v11,640,5,"images, shape [1,3,640,640], FLOAT","output0, shape [1,9,8400], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv116400ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v26,192,5,"images, shape [1,3,192,192], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv261920ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v26,256,5,"images, shape [1,3,256,256], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv262560ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v26,320,5,"images, shape [1,3,320,320], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv263200ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v26,416,5,"images, shape [1,3,416,416], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv264160ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Arena Breakout,v26,640,5,"images, shape [1,3,640,640], FLOAT","output0, shape [1,300,6], FLOAT",Enemy body | Enemy head | Teammate body | Light | Zombie,aqv266400ebody1ehead2tbody3light4zombie_1203_ONNX.zip
+Call of Duty (COD23),v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Teammate body,cod23v81920ebody1tbody_1203_ONNX.zip
+Call of Duty (COD23),v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Teammate body,cod23v82560ebody1tbody_1203_ONNX.zip
+Call of Duty (COD23),v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Teammate body,cod23v83200ebody1tbody_1203_ONNX.zip
+Call of Duty (COD23),v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Teammate body,cod23v84160ebody1tbody_1203_ONNX.zip
+Call of Duty (COD23),v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Teammate body,cod23v86400ebody1tbody_1203_ONNX.zip
+Call of Duty (COD23),v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Teammate body,cod23v111920ebody1tbody_1203_ONNX.zip
+Call of Duty (COD23),v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Teammate body,cod23v112560ebody1tbody_1203_ONNX.zip
+Call of Duty (COD23),v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Teammate body,cod23v113200ebody1tbody_1203_ONNX.zip
+Call of Duty (COD23),v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Teammate body,cod23v114160ebody1tbody_1203_ONNX.zip
+Call of Duty (COD23),v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Teammate body,cod23v116400ebody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2),v8,192,4,"images, shape [1,3,192,192], FLOAT","output0, shape [1,8,756], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv81920ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2),v8,256,4,"images, shape [1,3,256,256], FLOAT","output0, shape [1,8,1344], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv82560ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2),v8,320,4,"images, shape [1,3,320,320], FLOAT","output0, shape [1,8,2100], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv83200ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2),v8,416,4,"images, shape [1,3,416,416], FLOAT","output0, shape [1,8,3549], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv84160ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2),v8,640,4,"images, shape [1,3,640,640], FLOAT","output0, shape [1,8,8400], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv86400ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2),v11,192,4,"images, shape [1,3,192,192], FLOAT","output0, shape [1,8,756], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv111920ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2),v11,256,4,"images, shape [1,3,256,256], FLOAT","output0, shape [1,8,1344], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv112560ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2),v11,320,4,"images, shape [1,3,320,320], FLOAT","output0, shape [1,8,2100], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv113200ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2),v11,416,4,"images, shape [1,3,416,416], FLOAT","output0, shape [1,8,3549], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv114160ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2),v11,640,4,"images, shape [1,3,640,640], FLOAT","output0, shape [1,8,8400], FLOAT",Counter-Terrorist body | Counter-Terrorist head | Terrorist body | Terrorist head,csv116400ctbody1cthead2tbody3thead_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Counter-Terrorist body | Terrorist body,csloudav81920ctbody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Counter-Terrorist body | Terrorist body,csloudav82560ctbody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Counter-Terrorist body | Terrorist body,csloudav83200ctbody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Counter-Terrorist body | Terrorist body,csloudav84160ctbody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Counter-Terrorist body | Terrorist body,csloudav86400ctbody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Counter-Terrorist body | Terrorist body,csloudav111920ctbody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Counter-Terrorist body | Terrorist body,csloudav112560ctbody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Counter-Terrorist body | Terrorist body,csloudav113200ctbody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Counter-Terrorist body | Terrorist body,csloudav114160ctbody1tbody_1203_ONNX.zip
+Counter-Strike 2 (CS2) - Missed-Shot Detection,v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Counter-Terrorist body | Terrorist body,csloudav116400ctbody1tbody_1203_ONNX.zip
+CrossFire,v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy head | Enemy body,cfv81920ehead1ebody_1203_ONNX.zip
+CrossFire,v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy head | Enemy body,cfv82560ehead1ebody_1203_ONNX.zip
+CrossFire,v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy head | Enemy body,cfv83200ehead1ebody_1203_ONNX.zip
+CrossFire,v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy head | Enemy body,cfv84160ehead1ebody_1203_ONNX.zip
+CrossFire,v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy head | Enemy body,cfv86400ehead1ebody_1203_ONNX.zip
+CrossFire,v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy head | Enemy body,cfv111920ehead1ebody_1203_ONNX.zip
+CrossFire,v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy head | Enemy body,cfv112560ehead1ebody_1203_ONNX.zip
+CrossFire,v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy head | Enemy body,cfv113200ehead1ebody_1203_ONNX.zip
+CrossFire,v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy head | Enemy body,cfv114160ehead1ebody_1203_ONNX.zip
+CrossFire,v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy head | Enemy body,cfv116400ehead1ebody_1203_ONNX.zip
+Delta Force,v8,192,7,"images, shape [1,3,192,192], FLOAT","output0, shape [1,11,756], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv81920ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Delta Force,v8,256,7,"images, shape [1,3,256,256], FLOAT","output0, shape [1,11,1344], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv82560ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Delta Force,v8,320,7,"images, shape [1,3,320,320], FLOAT","output0, shape [1,11,2100], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv83200ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Delta Force,v8,416,7,"images, shape [1,3,416,416], FLOAT","output0, shape [1,11,3549], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv84160ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Delta Force,v8,640,7,"images, shape [1,3,640,640], FLOAT","output0, shape [1,11,8400], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv86400ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Delta Force,v11,192,7,"images, shape [1,3,192,192], FLOAT","output0, shape [1,11,756], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv111920ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Delta Force,v11,256,7,"images, shape [1,3,256,256], FLOAT","output0, shape [1,11,1344], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv112560ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Delta Force,v11,320,7,"images, shape [1,3,320,320], FLOAT","output0, shape [1,11,2100], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv113200ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Delta Force,v11,416,7,"images, shape [1,3,416,416], FLOAT","output0, shape [1,11,3549], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv114160ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Delta Force,v11,640,7,"images, shape [1,3,640,640], FLOAT","output0, shape [1,11,8400], FLOAT",Enemy body | Enemy head | Teammate | Downed player | AI | Light | Bachangshen (source class: bachangshen),sjzv116400ebody1ehead2duiyou3daodi4ai5deng6bachangshen_1203_ONNX.zip
+Game for Peace,v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Teammate body,hpjyv81920ebody1tbody_1203_ONNX.zip
+Game for Peace,v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Teammate body,hpjyv82560ebody1tbody_1203_ONNX.zip
+Game for Peace,v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Teammate body,hpjyv83200ebody1tbody_1203_ONNX.zip
+Game for Peace,v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Teammate body,hpjyv84160ebody1tbody_1203_ONNX.zip
+Game for Peace,v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Teammate body,hpjyv86400ebody1tbody_1203_ONNX.zip
+Game for Peace,v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Teammate body,hpjyv111920ebody1tbody_1203_ONNX.zip
+Game for Peace,v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Teammate body,hpjyv112560ebody1tbody_1203_ONNX.zip
+Game for Peace,v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Teammate body,hpjyv113200ebody1tbody_1203_ONNX.zip
+Game for Peace,v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Teammate body,hpjyv114160ebody1tbody_1203_ONNX.zip
+Game for Peace,v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Teammate body,hpjyv116400ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Teammate body,hpjypcv81920ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Teammate body,hpjypcv82560ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Teammate body,hpjypcv83200ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Teammate body,hpjypcv84160ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Teammate body,hpjypcv86400ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Teammate body,hpjypcv111920ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Teammate body,hpjypcv112560ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Teammate body,hpjypcv113200ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Teammate body,hpjypcv114160ebody1tbody_1203_ONNX.zip
+Game for Peace PC,v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Teammate body,hpjypcv116400ebody1tbody_1203_ONNX.zip
+Overwatch,v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Teammate body | Enemy body,owv81920tbody1ebody_1203_ONNX.zip
+Overwatch,v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Teammate body | Enemy body,owv82560tbody1ebody_1203_ONNX.zip
+Overwatch,v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Teammate body | Enemy body,owv83200tbody1ebody_1203_ONNX.zip
+Overwatch,v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Teammate body | Enemy body,owv84160tbody1ebody_1203_ONNX.zip
+Overwatch,v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Teammate body | Enemy body,owv86400tbody1ebody_1203_ONNX.zip
+Overwatch,v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Teammate body | Enemy body,owv111920tbody1ebody_1203_ONNX.zip
+Overwatch,v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Teammate body | Enemy body,owv112560tbody1ebody_1203_ONNX.zip
+Overwatch,v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Teammate body | Enemy body,owv113200tbody1ebody_1203_ONNX.zip
+Overwatch,v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Teammate body | Enemy body,owv114160tbody1ebody_1203_ONNX.zip
+Overwatch,v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Teammate body | Enemy body,owv116400tbody1ebody_1203_ONNX.zip
+PUBG: Battlegrounds,v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Head | Body,pubgv81920head1body_1203_ONNX.zip
+PUBG: Battlegrounds,v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Head | Body,pubgv82560head1body_1203_ONNX.zip
+PUBG: Battlegrounds,v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Head | Body,pubgv83200head1body_1203_ONNX.zip
+PUBG: Battlegrounds,v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Head | Body,pubgv84160head1body_1203_ONNX.zip
+PUBG: Battlegrounds,v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Head | Body,pubgv86400head1body_1203_ONNX.zip
+PUBG: Battlegrounds,v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Head | Body,pubgv111920head1body_1203_ONNX.zip
+PUBG: Battlegrounds,v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Head | Body,pubgv112560head1body_1203_ONNX.zip
+PUBG: Battlegrounds,v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Head | Body,pubgv113200head1body_1203_ONNX.zip
+PUBG: Battlegrounds,v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Head | Body,pubgv114160head1body_1203_ONNX.zip
+PUBG: Battlegrounds,v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Head | Body,pubgv116400head1body_1203_ONNX.zip
+SKJH,v8,192,4,"images, shape [1,3,192,192], FLOAT","output0, shape [1,8,756], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv81920e1dao2che3ma_1203_ONNX.zip
+SKJH,v8,256,4,"images, shape [1,3,256,256], FLOAT","output0, shape [1,8,1344], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv82560e1dao2che3ma_1203_ONNX.zip
+SKJH,v8,320,4,"images, shape [1,3,320,320], FLOAT","output0, shape [1,8,2100], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv83200e1dao2che3ma_1203_ONNX.zip
+SKJH,v8,416,4,"images, shape [1,3,416,416], FLOAT","output0, shape [1,8,3549], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv84160e1dao2che3ma_1203_ONNX.zip
+SKJH,v8,640,4,"images, shape [1,3,640,640], FLOAT","output0, shape [1,8,8400], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv86400e1dao2che3ma_1203_ONNX.zip
+SKJH,v11,192,4,"images, shape [1,3,192,192], FLOAT","output0, shape [1,8,756], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv111920e1dao2che3ma_1203_ONNX.zip
+SKJH,v11,256,4,"images, shape [1,3,256,256], FLOAT","output0, shape [1,8,1344], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv112560e1dao2che3ma_1203_ONNX.zip
+SKJH,v11,320,4,"images, shape [1,3,320,320], FLOAT","output0, shape [1,8,2100], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv113200e1dao2che3ma_1203_ONNX.zip
+SKJH,v11,416,4,"images, shape [1,3,416,416], FLOAT","output0, shape [1,8,3549], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv114160e1dao2che3ma_1203_ONNX.zip
+SKJH,v11,640,4,"images, shape [1,3,640,640], FLOAT","output0, shape [1,8,8400], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv116400e1dao2che3ma_1203_ONNX.zip
+SKJH,v26,192,4,"images, shape [1,3,192,192], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv261920e1dao2che3ma_1203_ONNX.zip
+SKJH,v26,256,4,"images, shape [1,3,256,256], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv262560e1dao2che3ma_1203_ONNX.zip
+SKJH,v26,320,4,"images, shape [1,3,320,320], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv263200e1dao2che3ma_1203_ONNX.zip
+SKJH,v26,416,4,"images, shape [1,3,416,416], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv264160e1dao2che3ma_1203_ONNX.zip
+SKJH,v26,640,4,"images, shape [1,3,640,640], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Downed player | Vehicle | Animal,skjhv266400e1dao2che3ma_1203_ONNX.zip
+Strinova,v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy | Enemy head,klbqv81920enemy1ehead_1203_ONNX.zip
+Strinova,v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy | Enemy head,klbqv82560enemy1ehead_1203_ONNX.zip
+Strinova,v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy | Enemy head,klbqv83200enemy1ehead_1203_ONNX.zip
+Strinova,v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy | Enemy head,klbqv84160enemy1ehead_1203_ONNX.zip
+Strinova,v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy | Enemy head,klbqv86400enemy1ehead_1203_ONNX.zip
+Strinova,v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy | Enemy head,klbqv111920enemy1ehead_1203_ONNX.zip
+Strinova,v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy | Enemy head,klbqv112560enemy1ehead_1203_ONNX.zip
+Strinova,v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy | Enemy head,klbqv113200enemy1ehead_1203_ONNX.zip
+Strinova,v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy | Enemy head,klbqv114160enemy1ehead_1203_ONNX.zip
+Strinova,v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy | Enemy head,klbqv116400enemy1ehead_1203_ONNX.zip
+Strinova,v26,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Enemy head,klbqv261920enemy1ehead_1203_ONNX.zip
+Strinova,v26,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Enemy head,klbqv262560enemy1ehead_1203_ONNX.zip
+Strinova,v26,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Enemy head,klbqv263200enemy1ehead_1203_ONNX.zip
+Strinova,v26,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Enemy head,klbqv264160enemy1ehead_1203_ONNX.zip
+Strinova,v26,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,300,6], FLOAT",Enemy | Enemy head,klbqv266400enemy1ehead_1203_ONNX.zip
+TF,v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Self | Body,tfv81920me1body_1203_ONNX.zip
+TF,v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Self | Body,tfv82560me1body_1203_ONNX.zip
+TF,v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Self | Body,tfv83200me1body_1203_ONNX.zip
+TF,v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Self | Body,tfv84160me1body_1203_ONNX.zip
+TF,v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Self | Body,tfv86400me1body_1203_ONNX.zip
+TF,v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Self | Body,tfv111920me1body_1203_ONNX.zip
+TF,v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Self | Body,tfv112560me1body_1203_ONNX.zip
+TF,v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Self | Body,tfv113200me1body_1203_ONNX.zip
+TF,v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Self | Body,tfv114160me1body_1203_ONNX.zip
+TF,v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Self | Body,tfv116400me1body_1203_ONNX.zip
+VALORANT (Purple),v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Enemy head,waziv81920ebody1ehead_1203_ONNX.zip
+VALORANT (Purple),v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Enemy head,waziv82560ebody1ehead_1203_ONNX.zip
+VALORANT (Purple),v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Enemy head,waziv83200ebody1ehead_1203_ONNX.zip
+VALORANT (Purple),v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Enemy head,waziv84160ebody1ehead_1203_ONNX.zip
+VALORANT (Purple),v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Enemy head,waziv86400ebody1ehead_1203_ONNX.zip
+VALORANT (Purple),v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Enemy head,waziv111920ebody1ehead_1203_ONNX.zip
+VALORANT (Purple),v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Enemy head,waziv112560ebody1ehead_1203_ONNX.zip
+VALORANT (Purple),v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Enemy head,waziv113200ebody1ehead_1203_ONNX.zip
+VALORANT (Purple),v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Enemy head,waziv114160ebody1ehead_1203_ONNX.zip
+VALORANT (Purple),v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Enemy head,waziv116400ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Enemy head,wahongv81920ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Enemy head,wahongv82560ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Enemy head,wahongv83200ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Enemy head,wahongv84160ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Enemy head,wahongv86400ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy body | Enemy head,wahongv111920ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy body | Enemy head,wahongv112560ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy body | Enemy head,wahongv113200ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy body | Enemy head,wahongv114160ebody1ehead_1203_ONNX.zip
+VALORANT (Red),v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy body | Enemy head,wahongv116400ebody1ehead_1203_ONNX.zip
+VALORANT (Yellow),v8,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy | Enemy head,wahuangv81920enemy1ehead_1203_ONNX.zip
+VALORANT (Yellow),v8,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy | Enemy head,wahuangv82560enemy1ehead_1203_ONNX.zip
+VALORANT (Yellow),v8,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy | Enemy head,wahuangv83200enemy1ehead_1203_ONNX.zip
+VALORANT (Yellow),v8,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy | Enemy head,wahuangv84160enemy1ehead_1203_ONNX.zip
+VALORANT (Yellow),v8,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy | Enemy head,wahuangv86400enemy1ehead_1203_ONNX.zip
+VALORANT (Yellow),v11,192,2,"images, shape [1,3,192,192], FLOAT","output0, shape [1,6,756], FLOAT",Enemy | Enemy head,wahuangv111920enemy1ehead_1203_ONNX.zip
+VALORANT (Yellow),v11,256,2,"images, shape [1,3,256,256], FLOAT","output0, shape [1,6,1344], FLOAT",Enemy | Enemy head,wahuangv112560enemy1ehead_1203_ONNX.zip
+VALORANT (Yellow),v11,320,2,"images, shape [1,3,320,320], FLOAT","output0, shape [1,6,2100], FLOAT",Enemy | Enemy head,wahuangv113200enemy1ehead_1203_ONNX.zip
+VALORANT (Yellow),v11,416,2,"images, shape [1,3,416,416], FLOAT","output0, shape [1,6,3549], FLOAT",Enemy | Enemy head,wahuangv114160enemy1ehead_1203_ONNX.zip
+VALORANT (Yellow),v11,640,2,"images, shape [1,3,640,640], FLOAT","output0, shape [1,6,8400], FLOAT",Enemy | Enemy head,wahuangv116400enemy1ehead_1203_ONNX.zip
