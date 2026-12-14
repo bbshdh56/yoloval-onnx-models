@@ -1,33 +1,37 @@
-# YOLOVAL · Game detection models in ONNX
+# YOLOVAL · ONNX models for VALORANT, Apex Legends and Counter-Strike 2 (CS2)
 
-**Latest update · December 2026 (1203)**
+YOLOVAL is a collection of ONNX object detection models for **VALORANT**, **Apex Legends** and **Counter-Strike 2 (CS2)** gameplay footage. The December 2026 update (1203) includes [190 model specifications](onnx-specs-1203.csv) and [32 gameplay examples](#gameplay-examples).
 
-I publish game-specific ONNX models for analyzing gameplay footage. This December update includes a [searchable table of all 190 model specifications](onnx-specs-1203.csv) and 32 visual examples. You can check the input size, output shape and class names before choosing a file.
+## Find your game
 
-**[Browse the GameVision catalog at yoloval.cc.cd](https://yoloval.cc.cd/?utm_source=github&utm_medium=showcase&utm_campaign=december_1203)** · **[View prices and downloads on Patreon](https://www.patreon.com/c/sugaraigogo/shop)**
+| Game | Available exports | What to check |
+| --- | --- | --- |
+| [VALORANT](https://yoloval.cc.cd/?q=VALORANT&utm_source=github&utm_medium=showcase&utm_campaign=december_1203#catalog) | v8, v11 | Choose the red, yellow or purple outline that matches your footage. |
+| [Apex Legends](https://yoloval.cc.cd/?q=Apex%20Legends&utm_source=github&utm_medium=showcase&utm_campaign=december_1203#catalog) | v8, v11, v26 | Check which output shape your software expects. |
+| [Counter-Strike 2 (CS2)](https://yoloval.cc.cd/?q=CS2&utm_source=github&utm_medium=showcase&utm_campaign=december_1203#catalog) | v8, v11 | Choose the standard or missed-shot detection variant. |
 
-The reference table and gallery are free to browse. I sell the ONNX files independently on Patreon. For a single model, select your game, export version and input size in the catalog. **View on Patreon** opens the matching listing.
+**[Browse the full GameVision catalog](https://yoloval.cc.cd/?utm_source=github&utm_medium=showcase&utm_campaign=december_1203)** · **[View prices and downloads on Patreon](https://www.patreon.com/c/sugaraigogo/shop)**
 
-## How to read the specifications
+The specification table and gallery are free. I sell the ONNX files independently on Patreon. Select a game, export version and input size in the catalog. **View on Patreon** opens the corresponding listing.
 
-Two models can take the same input size and return different outputs. Here are three entries from the December catalog.
+## Compare model specifications
 
-| Game | Export | Input size | Output shape | Classes |
-| --- | --- | --- | --- | --- |
-| Apex Legends | v11 | 416 × 416 | [1, 7, 3549] | 3 |
-| Apex Legends | v26 | 416 × 416 | [1, 300, 6] | 3 |
-| Delta Force | v11 | 416 × 416 | [1, 11, 3549] | 7 |
+These three v11 exports all accept a 416 × 416 image. Their outputs differ.
 
-1. Find your game or variant in the [CSV](onnx-specs-1203.csv). The 38 game and export combinations each come in five square input sizes, from 192 to 640 pixels.
-2. Match the exact size your software expects. The options are 192, 256, 320, 416 and 640.
-3. Compare the output shape and class order. The first name in the class list is class ID 0. The December Delta Force exports list seven classes. VALORANT red, yellow and purple outlines have separate entries.
+| Game and variant | Output shape | Classes |
+| --- | --- | ---: |
+| VALORANT (Yellow) | [1, 6, 3549] | 2 |
+| Apex Legends | [1, 7, 3549] | 3 |
+| Counter-Strike 2 (CS2) | [1, 8, 3549] | 4 |
 
-## Detection gallery
+The [full CSV](onnx-specs-1203.csv) lists five input sizes for each of the 38 game and export combinations. Choose 192, 256, 320, 416 or 640 pixels to match your software, then check the output shape and class order. The first name in each class list is class ID 0.
 
-[![32 gameplay detection examples in four panels, including CS2, VALORANT, Apex Legends, PUBG, Delta Force and Arena Breakout](gamevision-gallery.jpg)](gamevision-gallery.jpg)
+## Gameplay examples
 
-The gallery also includes CrossFire, Call of Duty (COD23), Strinova, Overwatch, Game for Peace, SKJH and THE FINALS. The original screenshots are shared across versions. Use the table for current filenames and specifications. These examples illustrate individual scenes, and performance varies with footage and software.
+[![VALORANT, Apex Legends and Counter-Strike 2 (CS2) detection examples from the 32-image YOLOVAL gallery](gamevision-gallery.jpg)](gamevision-gallery.jpg)
+
+The gallery also covers PUBG: Battlegrounds, Overwatch, Call of Duty (COD23), THE FINALS, CrossFire, Strinova, Game for Peace, SKJH, Delta Force and Arena Breakout. The original screenshots are shared across versions. Refer to the specification table for current filenames and class lists. These images illustrate individual scenes and do not measure accuracy or speed.
 
 [Archived full-resolution gallery with earlier 1026 filenames](yoloval.cc.cd_Detection_Overview_32_ONNX_EN.png)
 
-YOLOVAL is an independent publisher. Game names identify the footage shown. No endorsement by the game publishers or third-party software developers is implied.
+YOLOVAL is an independent publisher. Game names identify the footage shown. No endorsement by game publishers or third-party software developers is implied.
